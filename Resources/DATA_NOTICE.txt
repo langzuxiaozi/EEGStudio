@@ -1,0 +1,11 @@
+This demo includes the unmodified S001R04.edf recording from the PhysioNet EEG Motor Movement/Imagery Dataset v1.0.0, made available under the Open Data Commons Attribution License (ODC-By) v1.0.
+Dataset: https://physionet.org/content/eegmmidb/1.0.0/
+License: https://physionet.org/content/eegmmidb/view-license/1.0.0/
+Original file: https://physionet.org/files/eegmmidb/1.0.0/S001/S001R04.edf
+Verification download: https://physionet-open.s3.amazonaws.com/eegmmidb/1.0.0/S001/S001R04.edf
+SHA-256: 3d161f88e1c00632585287d2ce584c2bc0f08862438eb255ea8723e00fac693d
+
+Schalk, G. (2009). EEG Motor Movement/Imagery Dataset (version 1.0.0). PhysioNet. RRID:SCR_007345. https://doi.org/10.13026/C28G6P
+Schalk, G., McFarland, D.J., Hinterberger, T., Birbaumer, N., and Wolpaw, J.R. (2004). BCI2000: A General-Purpose Brain-Computer Interface (BCI) System. IEEE Transactions on Biomedical Engineering 51(6), 1034–1043. https://doi.org/10.1109/TBME.2004.827072
+Goldberger, A.L., et al. (2000). PhysioBank, PhysioToolkit, and PhysioNet. Circulation 101(23), e215–e220. https://doi.org/10.1161/01.CIR.101.23.e215
+Pollard, T., et al. (2026). PhysioNet as a global platform for biomedical research. Nature Health 1, 792–795. https://doi.org/10.1038/s44360-026-00096-z

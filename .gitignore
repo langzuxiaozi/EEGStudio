@@ -1,0 +1,13 @@
+# Finder 和 Xcode 的个人工作区状态
+.DS_Store
+xcuserdata/
+*.xcuserstate
+
+# 本地构建和测试产物。共享 Scheme 与 Package.resolved 纳入 Git。
+.build/
+build/
+DerivedData/
+*.xcresult
+
+# 工程生成脚本的字节码缓存
+__pycache__/

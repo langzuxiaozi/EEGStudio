@@ -1,0 +1,410 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		000000000000000000000016 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000001 /* AppDelegate.swift */; };
+		000000000000000000000017 /* StudioViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000002 /* StudioViewController.swift */; };
+		000000000000000000000018 /* Plots.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000003 /* Plots.swift */; };
+		000000000000000000000019 /* EDF.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000006 /* EDF.swift */; };
+		00000000000000000000001A /* DataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000007 /* DataSource.swift */; };
+		00000000000000000000001B /* RingBuffer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000008 /* RingBuffer.swift */; };
+		00000000000000000000001C /* SignalProcessing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000009 /* SignalProcessing.swift */; };
+		00000000000000000000001D /* StreamProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000A /* StreamProcessor.swift */; };
+		000000000000000000000020 /* S001R04.edf in Resources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000C /* S001R04.edf */; };
+		000000000000000000000021 /* DATA_NOTICE.txt in Resources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000D /* DATA_NOTICE.txt */; };
+		000000000000000000000023 /* CoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000F /* CoreTests.swift */; };
+		000000000000000000000036 /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = 000000000000000000000035 /* SnapKit */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		000000000000000000000031 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000030 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 00000000000000000000002F;
+			remoteInfo = EEGStudio;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		000000000000000000000002 /* StudioViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioViewController.swift; sourceTree = "<group>"; };
+		000000000000000000000003 /* Plots.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Plots.swift; sourceTree = "<group>"; };
+		000000000000000000000004 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		000000000000000000000006 /* EDF.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EDF.swift; sourceTree = "<group>"; };
+		000000000000000000000007 /* DataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataSource.swift; sourceTree = "<group>"; };
+		000000000000000000000008 /* RingBuffer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RingBuffer.swift; sourceTree = "<group>"; };
+		000000000000000000000009 /* SignalProcessing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignalProcessing.swift; sourceTree = "<group>"; };
+		00000000000000000000000A /* StreamProcessor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamProcessor.swift; sourceTree = "<group>"; };
+		00000000000000000000000C /* S001R04.edf */ = {isa = PBXFileReference; lastKnownFileType = text; path = S001R04.edf; sourceTree = "<group>"; };
+		00000000000000000000000D /* DATA_NOTICE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = DATA_NOTICE.txt; sourceTree = "<group>"; };
+		00000000000000000000000F /* CoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreTests.swift; sourceTree = "<group>"; };
+		000000000000000000000011 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		000000000000000000000012 /* EEGStudio.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = EEGStudio.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000013 /* EEGStudioTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = EEGStudioTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		00000000000000000000001F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000036 /* SnapKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000025 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000000005 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000001 /* AppDelegate.swift */,
+				000000000000000000000002 /* StudioViewController.swift */,
+				000000000000000000000003 /* Plots.swift */,
+				000000000000000000000004 /* Info.plist */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000B /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000006 /* EDF.swift */,
+				000000000000000000000007 /* DataSource.swift */,
+				000000000000000000000008 /* RingBuffer.swift */,
+				000000000000000000000009 /* SignalProcessing.swift */,
+				00000000000000000000000A /* StreamProcessor.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000E /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000000C /* S001R04.edf */,
+				00000000000000000000000D /* DATA_NOTICE.txt */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		000000000000000000000010 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000000F /* CoreTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		000000000000000000000014 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000012 /* EEGStudio.app */,
+				000000000000000000000013 /* EEGStudioTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		000000000000000000000015 = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000005 /* App */,
+				00000000000000000000000B /* Core */,
+				00000000000000000000000E /* Resources */,
+				000000000000000000000010 /* Tests */,
+				000000000000000000000011 /* README.md */,
+				000000000000000000000014 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		00000000000000000000002F /* EEGStudio */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00000000000000000000002B /* Build configuration list for PBXNativeTarget "EEGStudio" */;
+			buildPhases = (
+				00000000000000000000001E /* Sources */,
+				00000000000000000000001F /* Frameworks */,
+				000000000000000000000022 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = EEGStudio;
+			packageProductDependencies = (
+				000000000000000000000035 /* SnapKit */,
+			);
+			productName = EEGStudio;
+			productReference = 000000000000000000000012 /* EEGStudio.app */;
+			productType = "com.apple.product-type.application";
+		};
+		000000000000000000000033 /* EEGStudioTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00000000000000000000002E /* Build configuration list for PBXNativeTarget "EEGStudioTests" */;
+			buildPhases = (
+				000000000000000000000024 /* Sources */,
+				000000000000000000000025 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				000000000000000000000032 /* PBXTargetDependency */,
+			);
+			name = EEGStudioTests;
+			productName = EEGStudioTests;
+			productReference = 000000000000000000000013 /* EEGStudioTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000030 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					00000000000000000000002F = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					000000000000000000000033 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 00000000000000000000002F;
+					};
+				};
+			};
+			buildConfigurationList = 000000000000000000000028 /* Build configuration list for PBXProject "EEGStudio" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000015;
+			packageReferences = (
+				000000000000000000000034 /* XCRemoteSwiftPackageReference "SnapKit" */,
+			);
+			productRefGroup = 000000000000000000000014 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				00000000000000000000002F /* EEGStudio */,
+				000000000000000000000033 /* EEGStudioTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		000000000000000000000022 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000020 /* S001R04.edf in Resources */,
+				000000000000000000000021 /* DATA_NOTICE.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		00000000000000000000001E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000016 /* AppDelegate.swift in Sources */,
+				000000000000000000000017 /* StudioViewController.swift in Sources */,
+				000000000000000000000018 /* Plots.swift in Sources */,
+				000000000000000000000019 /* EDF.swift in Sources */,
+				00000000000000000000001A /* DataSource.swift in Sources */,
+				00000000000000000000001B /* RingBuffer.swift in Sources */,
+				00000000000000000000001C /* SignalProcessing.swift in Sources */,
+				00000000000000000000001D /* StreamProcessor.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000024 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000023 /* CoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		000000000000000000000032 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 00000000000000000000002F /* EEGStudio */;
+			targetProxy = 000000000000000000000031 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		000000000000000000000026 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LM_SKIP_METADATA_EXTRACTION = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		000000000000000000000027 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LM_SKIP_METADATA_EXTRACTION = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		000000000000000000000029 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.eegstudio.demo;
+				PRODUCT_NAME = EEGStudio;
+			};
+			name = Debug;
+		};
+		00000000000000000000002A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.eegstudio.demo;
+				PRODUCT_NAME = EEGStudio;
+			};
+			name = Release;
+		};
+		00000000000000000000002C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.eegstudio.demo.tests;
+				PRODUCT_NAME = EEGStudioTests;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/EEGStudio.app/EEGStudio";
+			};
+			name = Debug;
+		};
+		00000000000000000000002D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.eegstudio.demo.tests;
+				PRODUCT_NAME = EEGStudioTests;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/EEGStudio.app/EEGStudio";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		000000000000000000000028 /* Build configuration list for PBXProject "EEGStudio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000026 /* Debug */,
+				000000000000000000000027 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00000000000000000000002B /* Build configuration list for PBXNativeTarget "EEGStudio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000029 /* Debug */,
+				00000000000000000000002A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00000000000000000000002E /* Build configuration list for PBXNativeTarget "EEGStudioTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000002C /* Debug */,
+				00000000000000000000002D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		000000000000000000000034 /* XCRemoteSwiftPackageReference "SnapKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SnapKit/SnapKit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		000000000000000000000035 /* SnapKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 000000000000000000000034 /* XCRemoteSwiftPackageReference "SnapKit" */;
+			productName = SnapKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 000000000000000000000030 /* Project object */;
+}
